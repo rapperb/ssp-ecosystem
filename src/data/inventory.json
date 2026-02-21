@@ -1,0 +1,74 @@
+{
+  "pax_assistance": {
+    "benefits": [
+      "Centro de Salud Emocional",
+      "App Pax Cash",
+      "Telemedicina inmediata",
+      "Ausencia de Letra Chica"
+    ],
+    "upgrades": [
+      "Deportes",
+      "Dispositivos",
+      "Mascotas"
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "author": "María G.",
+        "rating": 5,
+        "text": "Excelente servicio médico rápido, sin poner dinero de mi bolsillo.",
+        "verified": true,
+        "source": "Trustpilot"
+      },
+      {
+        "id": 2,
+        "author": "Carlos M.",
+        "rating": 5,
+        "text": "El centro de salud emocional me ayudó muchísimo durante mi crisis en Europa. Increíble atención.",
+        "verified": true,
+        "source": "Trustpilot"
+      }
+    ]
+  },
+  "tas_corporate": {
+    "highlights": [
+      "Adelanto de Fianzas",
+      "Defensa Jurídica",
+      "25 años de experiencia multilatina"
+    ],
+    "tiers": [
+      {
+        "id": "lite",
+        "name": "Plan Lite",
+        "coverage": "30.000 USD/EUR",
+        "features": [
+          "Atención médica básica",
+          "Telemedicina corporativa",
+          "Adelanto de Fianzas hasta 1,000 USD"
+        ]
+      },
+      {
+        "id": "ideal",
+        "name": "Plan Ideal",
+        "coverage": "75.000 USD/EUR",
+        "features": [
+          "Atención médica premium",
+          "Defensa Jurídica en destino",
+          "Rastreo de equipaje prioritario"
+        ]
+      },
+      {
+        "id": "gold",
+        "name": "Plan Gold",
+        "coverage": "100.000 USD/EUR",
+        "recommended": true,
+        "features": [
+          "Cobertura máxima global",
+          "Gastos por cancelación",
+          "Topes preferenciales en Norteamérica",
+          "Asistencia 24/7 VIP"
+        ]
+      }
+    ]
+  }
+}
